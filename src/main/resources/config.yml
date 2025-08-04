@@ -1,0 +1,40 @@
+# Event arenas configuration
+#Made by ItzAbood69 for support here dsc.gg/ZoneMine
+arenas:
+  Spleef:
+    world: world
+    x: 100
+    y: 64
+    z: 100
+  RedRover:
+    world: world
+    x: 200
+    y: 64
+    z: 200
+  ColourSwitch:
+    world: world
+    x: 300
+    y: 64
+    z: 300
+  CPvPTournament:
+    world: world
+    x: 400
+    y: 64
+    z: 400
+  Sumo:
+    world: world
+    x: 500
+    y: 64
+    z: 500
+
+# Advertisement messages
+ad-messages:
+  - "&6Check out ItzAbood69's awesome content!"
+  - "&bThis event powered by ItzAbood69!"
+  - "&aLike and subscribe to ItzAbood69!"
+
+# Advertisement interval in seconds (default 1800 = 30 minutes)
+ad-interval: 1800
+
+# Reward command template
+reward-command: "give %player% diamond 1"

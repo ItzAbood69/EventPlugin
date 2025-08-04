@@ -1,0 +1,15 @@
+name: EventPlugin
+version: 1.0.0
+main: org.itzabood69.battelevent.EventPlugin
+api-version: 1.21
+authors: [ItzAbood69]
+description: Advanced event hosting plugin with built-in games
+commands:
+  event:
+    description: Manage events
+    usage: /event <host|join|start|stop|list|reward|setarena|reload|info>
+    aliases: [evt]
+permissions:
+  event.admin:
+    description: Allows event admin commands
+    default: op
